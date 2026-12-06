@@ -110,19 +110,16 @@
         <div class="hero-telemetry-strip reveal reveal-delay-3" role="region" aria-label="Candidate snapshot">
           <div class="telemetry-pill">
             <span class="telemetry-icon" aria-hidden="true">📍</span>
-            <span><strong>Location:</strong> India (IST) · Open to Remote &amp; Relocation</span>
+            <span><strong>Location:</strong> India (IST) · Remote &amp; Relocation</span>
           </div>
-          <span class="telemetry-separator" aria-hidden="true">·</span>
           <div class="telemetry-pill">
             <span class="telemetry-icon" aria-hidden="true">🎓</span>
-            <span><strong>Education:</strong> B.Tech in Computer Science, 2024</span>
+            <span><strong>Education:</strong> B.Tech CSE, 2024</span>
           </div>
-          <span class="telemetry-separator" aria-hidden="true">·</span>
           <div class="telemetry-pill">
             <span class="telemetry-icon" aria-hidden="true">🏆</span>
-            <span><strong>Hackathon:</strong> Finalist, IIT Guwahati Data Analytics</span>
+            <span><strong>Hackathon:</strong> IIT Guwahati Finalist</span>
           </div>
-          <span class="telemetry-separator" aria-hidden="true">·</span>
           <div class="telemetry-pill">
             <span class="telemetry-icon" aria-hidden="true">💼</span>
             <span><strong>Target Roles:</strong> Data Analyst · Analytics Engineer</span>
@@ -409,18 +406,21 @@
         <div class="projects-grid" id="projects-grid">
 
           <!-- Card 1: MycoMetrics - AgTech Analytics & Modern Data Stack -->
-          <div class="project-card reveal" data-category="analytics-bi">
-            <div class="project-visual" style="background: linear-gradient(135deg, rgba(255, 105, 75, 0.16), rgba(255, 240, 0, 0.08));">
+          <div class="project-card project-featured reveal" data-category="analytics-bi">
+            <div class="project-visual" style="background: linear-gradient(135deg, rgba(255, 105, 75, 0.14), rgba(0, 229, 255, 0.08));">
               <div class="project-window-bar">
                 <div class="window-dots" aria-hidden="true">
                   <span class="window-dot dot-red"></span>
                   <span class="window-dot dot-yellow"></span>
                   <span class="window-dot dot-green"></span>
                 </div>
-                <span class="window-slug">alok/mycometrics.duckdb</span>
+                <span class="window-slug">alok/mycometrics.duckdb · docs/figures</span>
               </div>
               <div class="project-visual-body">
-                <span class="project-brand-badge">AgTech Analytics</span>
+                <div class="project-chart-frame">
+                  <img src="assets/fig5_loss_stage_breakdown.png" alt="MycoMetrics loss stage breakdown chart showing 78.1% of physical crop biomass loss occurs in cold storage spoilage" class="project-chart-img" loading="lazy" />
+                </div>
+                <p class="project-chart-caption">Output figure: 78.1% of crop biomass loss traced to cold-storage expiration</p>
               </div>
             </div>
             <div class="project-info">
@@ -443,10 +443,11 @@
                 <code>Harvest &amp; Ledger Logs (SHA-256) → DuckDB → dbt Medallion (38 models) → CI/CD Gates → Power BI Dashboards</code>
               </div>
               <p class="project-result">
-                A real-world freelance analytics project for an urban indoor mushroom cultivation business with an active Shopify store. Refactored ad-hoc operational spreadsheets and online sales exports into a 4-tier dbt Core Medallion dimensional architecture (38 models, 87 automated tests) in DuckDB, with cryptographic row fingerprinting (SHA-256) for idempotent loads and automated GitHub Actions CI/CD quality gates ($0.00 / 0.000 kg variance). Built executive Power BI dashboards connecting farm harvest logs with online orders, giving leadership clear visibility into batch yields and unit economics during weekly operational reviews.
+                A real-world freelance analytics project for an urban indoor mushroom cultivation business with an active Shopify store. Refactored ad-hoc operational spreadsheets and online sales exports into a 4-tier dbt Core Medallion dimensional architecture (38 models, 87 automated tests) in DuckDB, with cryptographic row fingerprinting (SHA-256) for idempotent loads and automated GitHub Actions CI/CD quality gates ($0.00 / 0.000 kg variance). Loss-stage analytics surfaced that 78.1% of physical crop loss occurred in cold-storage spoilage rather than cultivation, giving leadership clear visibility into batch yields and unit economics during weekly Power BI reviews.
               </p>
               <div class="project-actions">
                 <a href="https://github.com/Alokkr00/mushroom-analytics" target="_blank" rel="noopener noreferrer" class="btn-project primary">GitHub Repository ↗</a>
+                <a href="https://github.com/Alokkr00/mushroom-analytics/tree/main/docs/figures" target="_blank" rel="noopener noreferrer" class="btn-project">Analytical Figures ↗</a>
               </div>
             </div>
           </div>
@@ -725,7 +726,7 @@
             </div>
 
             <!-- Stage 4 -->
-            <div class="pipeline-stage-card reveal reveal-delay-3">
+            <div class="pipeline-stage-card stage-wide reveal reveal-delay-3">
               <div class="stage-header">
                 <span class="stage-step">STAGE 04</span>
                 <span class="stage-badge governance">ML &amp; Governance</span>
@@ -750,7 +751,7 @@
             </div>
 
             <!-- Stage 5 -->
-            <div class="pipeline-stage-card reveal reveal-delay-4">
+            <div class="pipeline-stage-card stage-wide stage-last reveal reveal-delay-4">
               <div class="stage-header">
                 <span class="stage-step">STAGE 05</span>
                 <span class="stage-badge serving">Serving &amp; Insights</span>
@@ -878,7 +879,7 @@
             <span class="section-label">— Ingress & Contact</span>
             <h2 class="section-title">Let's Build Data Systems Together</h2>
             <p>
-              Have a data pipeline to architect, analytics workflows to build, or an open engineering role? Connect directly via email, GitHub, LinkedIn, or submit a message below.
+              Looking to automate SQL/Python reporting pipelines, build executive Power BI dashboards, or hiring for a Data Analyst / Analytics Engineer role? Connect directly via email, GitHub, LinkedIn, or submit a message below.
             </p>
             
             <div class="contact-channels-list">
@@ -933,11 +934,11 @@
                 <label for="subject">Project Focus / Inquiry <span class="required-star" aria-hidden="true">*</span></label>
                 <select id="subject" name="subject" required aria-required="true" aria-describedby="subject-error">
                   <option value="" disabled selected>Select project focus</option>
-                  <option value="data-engineering">Data Pipelines &amp; ETL Architecture</option>
                   <option value="data-analysis">Data Analysis &amp; Predictive Modeling</option>
-                  <option value="ai-integration">AI Pipelines &amp; Agentic Systems</option>
-                  <option value="quant-trading">Quantitative Trading &amp; OMS</option>
-                  <option value="fulltime-opportunity">Full-Time / Contract Role</option>
+                  <option value="bi-dashboards">BI Dashboards &amp; Reporting (Power BI / Tableau)</option>
+                  <option value="analytics-engineering">Analytics Engineering (dbt / SQL / DuckDB)</option>
+                  <option value="data-pipelines">Automated ETL &amp; Python Pipelines</option>
+                  <option value="fulltime-opportunity">Full-Time / Contract Data Role</option>
                   <option value="other">Other Collaboration</option>
                 </select>
                 <span class="field-error-msg" id="subject-error" role="alert"></span>

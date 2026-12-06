@@ -590,7 +590,7 @@ document.addEventListener('DOMContentLoaded', () => {
           const category = card.getAttribute('data-category');
           if (filter === 'all' || category === filter) {
             visibleCount++;
-            card.style.display = 'flex';
+            card.style.display = '';
             if (prefersReducedMotion) {
               card.style.opacity = '1';
               card.style.transform = 'none';
